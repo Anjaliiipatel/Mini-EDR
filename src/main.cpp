@@ -1,9 +1,12 @@
 // main entry point for the EDR application
 
 #include <iostream>
+#include <string>
 #include <vector>
 
 #include "process_monitor.h"
+
+bool IsSuspicious(const std::string& processName);
 
 int main()
 {
@@ -20,6 +23,13 @@ int main()
             << " | Parent PID: "
             << process.parentPid
             << "\n";
+        if (IsSuspicious(process.processName))
+        {
+            std::cout << " [SUSPICIOUS]\n"
+                      << "Process: "
+                      << process.processName
+                      << "\nSeverity: MEDIUM\n\n";
+        }
     }
 
     return 0;
