@@ -1,0 +1,4 @@
+# ninja log v6
+38	2100	8031901071887969	CMakeFiles/MiniEDR.dir/src/process_monitor.cpp.obj	dca7a191a80f1864
+23	2236	8031901071737878	CMakeFiles/MiniEDR.dir/src/main.cpp.obj	3ddacede2573f7ce
+2236	3093	8031901093869477	MiniEDR.exe	d719587c8726697a
